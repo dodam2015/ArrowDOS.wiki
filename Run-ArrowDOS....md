@@ -1,2 +1,3 @@
-Run PythonPather.
-PythonPather = [link](https://mega.nz/folder/TB0GgKaZ#f0rQLBRSstxh269XO4KMGA)
+Install Python3.12.6+
+Then, install pip:
+python -m pip install textual tqdm pathlib zipfile time random shutil os sys subprocess
