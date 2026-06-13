@@ -1,1 +1,1 @@
-2026 ArrowCorp. -ANY-
+ArrowCorp. 2026
